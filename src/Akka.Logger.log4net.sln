@@ -1,0 +1,63 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Akka.Logger.log4net", "Akka.Logger.log4net\Akka.Logger.log4net.csproj", "{8B57B754-24FC-4825-8A50-B9E3F919BB3A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{828A76CC-8178-4470-B20B-DA78673D91C4}"
+	ProjectSection(SolutionItems) = preProject
+		..\README.md = ..\README.md
+		..\RELEASE_NOTES.md = ..\RELEASE_NOTES.md
+		..\build.ps1 = ..\build.ps1
+		..\global.json = ..\global.json
+		Directory.Build.props = Directory.Build.props
+		Directory.Packages.props = Directory.Packages.props
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{D27357E5-702C-4E85-95A1-969FDCF765A6}"
+	ProjectSection(SolutionItems) = preProject
+		..\.github\dependabot.yaml = ..\.github\dependabot.yaml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workflows", "workflows", "{7AD6435A-870C-4D7D-859D-9FF1C5C72C58}"
+	ProjectSection(SolutionItems) = preProject
+		..\.github\workflows\pr_validation.yaml = ..\.github\workflows\pr_validation.yaml
+		..\.github\workflows\publish_nuget.yml = ..\.github\workflows\publish_nuget.yml
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "scripts", "scripts", "{73437FA7-88B8-4F5E-95B4-EF09F65AF87E}"
+	ProjectSection(SolutionItems) = preProject
+		..\scripts\bumpVersion.ps1 = ..\scripts\bumpVersion.ps1
+		..\scripts\getReleaseNotes.ps1 = ..\scripts\getReleaseNotes.ps1
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Akka.Logger.log4net.Tests", "Akka.Logger.log4net.Tests\Akka.Logger.log4net.Tests.csproj", "{F2BC0EB5-17AF-46A3-B0A9-935B1803504F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B57B754-24FC-4825-8A50-B9E3F919BB3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B57B754-24FC-4825-8A50-B9E3F919BB3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B57B754-24FC-4825-8A50-B9E3F919BB3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B57B754-24FC-4825-8A50-B9E3F919BB3A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F2BC0EB5-17AF-46A3-B0A9-935B1803504F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F2BC0EB5-17AF-46A3-B0A9-935B1803504F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F2BC0EB5-17AF-46A3-B0A9-935B1803504F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F2BC0EB5-17AF-46A3-B0A9-935B1803504F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D27357E5-702C-4E85-95A1-969FDCF765A6} = {828A76CC-8178-4470-B20B-DA78673D91C4}
+		{7AD6435A-870C-4D7D-859D-9FF1C5C72C58} = {D27357E5-702C-4E85-95A1-969FDCF765A6}
+		{73437FA7-88B8-4F5E-95B4-EF09F65AF87E} = {828A76CC-8178-4470-B20B-DA78673D91C4}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F927F8DD-8EEC-49AB-BDD2-EC7CE44C3FF9}
+	EndGlobalSection
+EndGlobal
